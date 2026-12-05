@@ -2,7 +2,7 @@
   {
     "name": "tcc",
     "version": "0.9.28rc",
-    "size": 668004,
+    "size": 667996,
     "description": "Tiny C Compiler for ByteOS. Builds C sources into .byte applications (--byte) or ELF (--elf). Ships headers, libtcc1 and examples.",
     "url": "https://raw.githubusercontent.com/ByteOS-Off/byteos-packages/main/tcc.pbag"
   }
