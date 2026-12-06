@@ -2,7 +2,7 @@
   {
     "name": "tcc",
     "version": "0.9.28rc",
-    "size": 669518,
+    "size": 669486,
     "description": "Tiny C Compiler for ByteOS. Default build links against the shared runtime os.plib (printf/malloc/fopen/dlopen come from the system library); --static embeds libc.a, --elf writes raw ELF.",
     "url": "https://raw.githubusercontent.com/ByteOS-Off/byteos-packages/main/tcc.pbag"
   }
