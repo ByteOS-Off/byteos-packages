@@ -5,5 +5,12 @@
     "size": 669486,
     "description": "Tiny C Compiler for ByteOS. Default build links against the shared runtime os.plib (printf/malloc/fopen/dlopen come from the system library); --static embeds libc.a, --elf writes raw ELF.",
     "url": "https://raw.githubusercontent.com/ByteOS-Off/byteos-packages/main/tcc.pbag"
+  },
+  {
+    "name": "winbox",
+    "version": "0.1",
+    "size": 30102,
+    "description": "Minimal Windows x64 (PE32+) compatibility layer for ByteOS. Runs simple .exe console programs from CMD: run winbox.byte examples/hello.exe. Package includes examples/hello.exe and native examples/hello.byte.",
+    "url": "https://raw.githubusercontent.com/ByteOS-Off/byteos-packages/main/winbox.pbag"
   }
 ]
