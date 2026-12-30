@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "name": "tcc",
     "version": "0.9.28rc",
@@ -12,5 +12,13 @@
     "size": 856274,
     "description": "Windows PE32/PE32+ compatibility layer for ByteOS (x86-64 and native 32-bit compatibility mode) with ByteOS window-server bridge, USER32 message loop and GDI32 software drawing. Examples: run winbox.byte examples/hello.exe, run winbox.byte examples/gui.exe, run winbox.byte examples/hello32.exe (PE32), and native examples/gui.byte.",
     "url": "https://raw.githubusercontent.com/ByteOS-Off/byteos-packages/main/winbox.pbag"
+  },
+  {
+    "name": "media-samples",
+    "version": "1.0",
+    "size": 39946,
+    "description": "Open public-domain melody and sample images: installs WAV into user Music and PNG/JPEG/WebP/SVG into Images.",
+    "path": "users",
+    "url": "https://raw.githubusercontent.com/ByteOS-Off/byteos-packages/main/media-samples.pbag"
   }
 ]
