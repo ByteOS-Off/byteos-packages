@@ -13,12 +13,13 @@
     "sha256": "2a12fe3a5bf0bd2e8d863d7058ae9a8d79d07edb97c202638fc8cf6c1214d4ae",
     "signature": "",
     "depends": [],
-    "recommends": []
+    "recommends": [],
+    "associations": []
   },
   {
     "name": "winbox",
     "version": "0.1",
-    "size": 856910,
+    "size": 856961,
     "description": "Windows PE32/PE32+ compatibility layer for ByteOS (x86-64 and native 32-bit compatibility mode) with ByteOS window-server bridge, USER32 message loop and GDI32 software drawing. Examples: run winbox.byte examples/hello.exe, run winbox.byte examples/gui.exe, run winbox.byte examples/hello32.exe (PE32), and native examples/gui.byte.",
     "url": "https://raw.githubusercontent.com/ByteOS-Off/byteos-packages/main/winbox.pbag",
     "category": "tools",
@@ -26,10 +27,13 @@
     "homepage": "https://github.com/ByteOS-Off/byteos-os",
     "source_url": "https://github.com/ByteOS-Off/byteos-os/tree/main/pkg/winbox",
     "icon": "icons/winbox.png",
-    "sha256": "ce3233900c26d0cb4193c652473d24588541d15f93604d0fe17706c56075606b",
+    "sha256": "d50403ef8f8d152966a3059e2139f1fc08e0dcf6e59a8fb98df649042528c86e",
     "signature": "",
     "depends": [],
-    "recommends": []
+    "recommends": [],
+    "associations": [
+      ".exe=cmd:run winbox.byte {file}"
+    ]
   },
   {
     "name": "media-samples",
@@ -46,6 +50,7 @@
     "signature": "",
     "depends": [],
     "recommends": [],
+    "associations": [],
     "path": "users"
   }
 ]
