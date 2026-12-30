@@ -2,23 +2,50 @@
   {
     "name": "tcc",
     "version": "0.9.28rc",
-    "size": 669486,
+    "size": 669917,
     "description": "Tiny C Compiler for ByteOS. Default build links against the shared runtime os.plib (printf/malloc/fopen/dlopen come from the system library); --static embeds libc.a, --elf writes raw ELF.",
-    "url": "https://raw.githubusercontent.com/ByteOS-Off/byteos-packages/main/tcc.pbag"
+    "url": "https://raw.githubusercontent.com/ByteOS-Off/byteos-packages/main/tcc.pbag",
+    "category": "development",
+    "license": "LGPL-2.1",
+    "homepage": "https://bellard.org/tcc/",
+    "source_url": "https://github.com/ByteOS-Off/tinycc",
+    "icon": "icons/tcc.png",
+    "sha256": "2a12fe3a5bf0bd2e8d863d7058ae9a8d79d07edb97c202638fc8cf6c1214d4ae",
+    "signature": "",
+    "depends": [],
+    "recommends": []
   },
   {
     "name": "winbox",
     "version": "0.1",
-    "size": 856274,
+    "size": 856910,
     "description": "Windows PE32/PE32+ compatibility layer for ByteOS (x86-64 and native 32-bit compatibility mode) with ByteOS window-server bridge, USER32 message loop and GDI32 software drawing. Examples: run winbox.byte examples/hello.exe, run winbox.byte examples/gui.exe, run winbox.byte examples/hello32.exe (PE32), and native examples/gui.byte.",
-    "url": "https://raw.githubusercontent.com/ByteOS-Off/byteos-packages/main/winbox.pbag"
+    "url": "https://raw.githubusercontent.com/ByteOS-Off/byteos-packages/main/winbox.pbag",
+    "category": "tools",
+    "license": "Source-available (no license file)",
+    "homepage": "https://github.com/ByteOS-Off/byteos-os",
+    "source_url": "https://github.com/ByteOS-Off/byteos-os/tree/main/pkg/winbox",
+    "icon": "icons/winbox.png",
+    "sha256": "ce3233900c26d0cb4193c652473d24588541d15f93604d0fe17706c56075606b",
+    "signature": "",
+    "depends": [],
+    "recommends": []
   },
   {
     "name": "media-samples",
     "version": "1.0",
-    "size": 39946,
+    "size": 40357,
     "description": "Open public-domain melody and sample images: installs WAV into user Music and PNG/JPEG/WebP/SVG into Images.",
-    "path": "users",
-    "url": "https://raw.githubusercontent.com/ByteOS-Off/byteos-packages/main/media-samples.pbag"
+    "url": "https://raw.githubusercontent.com/ByteOS-Off/byteos-packages/main/media-samples.pbag",
+    "category": "media",
+    "license": "Public domain",
+    "homepage": "https://github.com/ByteOS-Off/byteos-packages",
+    "source_url": "https://github.com/ByteOS-Off/byteos-packages",
+    "icon": "icons/media-samples.png",
+    "sha256": "d46c81e41c26dd6ecc9ecd9549d36c29ea38afc07d06c204facd7b7d23148b65",
+    "signature": "",
+    "depends": [],
+    "recommends": [],
+    "path": "users"
   }
 ]
