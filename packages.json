@@ -27,7 +27,7 @@
     "homepage": "https://github.com/ByteOS-Off/byteos-os",
     "source_url": "https://github.com/ByteOS-Off/byteos-os/tree/main/pkg/winbox",
     "icon": "icons/winbox.png",
-    "sha256": "afbed450584afceed4e9c661f1c9f39ef648431b25c207928d38cbe4c1cef33d",
+    "sha256": "25a44f98cb580b49f69ce5f09906d7960570e7a21ec571dc805463036604bff4",
     "signature": "",
     "depends": [],
     "recommends": [],
